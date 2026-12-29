@@ -1,32 +1,40 @@
 # Hey, I'm Vishnu Pratap Singh 👋
 
-**Student | Developer | AI & Automation Enthusiast**
+**Student | Developer | AI & Automation Builder**
 
-I'm a student developer fascinated by the intersection of software engineering, artificial intelligence, and automation.
+I'm a student developer fascinated by the intersection of software engineering, artificial intelligence, and workflow automation. I enjoy exploring how systems work, experimenting with emerging tools, and turning ideas into practical, working projects.
 
-I enjoy exploring how things work, experimenting with emerging technologies, and turning ideas into practical projects. From writing Python scripts and building web applications to experimenting with AI agents and automation workflows, I'm constantly learning by building.
+### ✨ Featured Projects
+
+| Project | Stack | What it does |
+| --- | --- | --- |
+| [interactup-platform](https://github.com/TechVish2011/interactup-platform) | Node.js · Express · EJS · SQLite | Public speaking, debate, and leadership community platform. |
+| [studysprint-iaib-2026](https://github.com/TechVish2011/studysprint-iaib-2026) | Web · JavaScript | Focused study sprint application built for IAIB 2026. |
+| [Focus-Spot](https://github.com/TechVish2011/Focus-Spot) | Web · Productivity | Distraction-free focus environment for deep work sessions. |
+| [dinoctor-automation](https://github.com/TechVish2011/dinoctor-automation) | PowerShell · UI Automation | Automation control toolkit for Dinoctor Video Maker. |
+| [CSV Quality Checker (Gist)](https://gist.github.com/TechVish2011/5692387ce6d65a298b5c05fa8f4e3380) | Python · unittest | Dependency-free CSV validation and profiling script with unit tests. |
 
 ### 🚀 What I'm Exploring
 
-- **Software Development:** Python, C++, problem-solving, DSA, and programming fundamentals.
-- **Web Development:** HTML, CSS, JavaScript, APIs, and building functional web experiences.
-- **AI & Agentic Systems:** AI agents, LLMs, local AI models, and intelligent workflows.
-- **Automation:** n8n, API integrations, webhooks, and workflow orchestration.
-- **Developer Ecosystem:** Git, GitHub, VS Code, and open-source development.
+- **Software Development:** Python, C++, JavaScript, problem-solving, and clean fundamentals.
+- **Full-Stack Web:** Node.js, Express, EJS, SQLite, REST APIs, and responsive UIs.
+- **AI & Agentic Systems:** AI agents, MCP workflows, local models, and multi-agent orchestration.
+- **Automation:** n8n, PowerShell UI automation, webhooks, and repeatable pipelines.
+- **Developer Ecosystem:** Git, GitHub, VS Code, and open-source building.
 
 ### 🛠️ Technologies & Tools
 
-**Languages:** Python · C++ · JavaScript · HTML · CSS
+**Languages:** Python · C++ · JavaScript · PowerShell · HTML · CSS
 
-**AI & Automation:** Ollama · n8n · LLMs · AI Agents
+**Backend & Data:** Node.js · Express · EJS · SQLite
+
+**AI & Automation:** Ollama · n8n · MCP · LLMs · AI Agents
 
 **Tools:** Git · GitHub · VS Code · DaVinci Resolve
 
 ### 🌱 My Approach
 
-I believe the best way to learn technology is to build with it.
-
-I share experiments, projects, useful implementations, and things I learn along the way. Not everything will be perfect, but every project is an opportunity to get better.
+I believe the best way to learn technology is to build with it. I share experiments, utilities, and working projects as I go—shipping, breaking, learning, and refining.
 
 ### 🤝 Let's Connect
 
